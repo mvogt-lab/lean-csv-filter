@@ -1,0 +1,11 @@
+# mvogt-lab local ignores (01d9b9)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+*.log
