@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lean-csv-filter"
+version = "0.5.3"
+description = "Lightweight Python CLI utility (01d9b9) for csv filter with clean stdout formatting."
+authors = [{ name = "mvogt-lab" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
